@@ -6,7 +6,7 @@ import polyline
 from datetime import datetime, timedelta, timezone
 from django.conf import settings
 
-
+ORS_API_KEY = os.environ.get("ORS_API_KEY", "")
 # API CONFIGURATION
 ORS_BASE = "https://api.heigit.org/openrouteservice"
 OPEN_METEO = "https://api.open-meteo.com/v1/forecast"
